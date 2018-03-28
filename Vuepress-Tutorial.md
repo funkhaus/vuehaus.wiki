@@ -1,5 +1,6 @@
-# Vuepress Tutorial
 **Vuepress** is a boilerplate template used to build fast, responsive [Vue.js](https://vuejs.org/) sites with the reliability and wide support of [WordPress](https://wordpress.org/). It’s built and maintained by [Funkhaus](http://funkhaus.us/).
+
+This tutorial is a work in progress! Please feel free to raise issues or reach out to the team for more information.
 
 ## Prerequisites
 
