@@ -1,5 +1,3 @@
-## Vuepress Front-End
-
 If you navigate to your current site, you’ll just see an empty page. Let’s fix that.
 
 Open up the Vuepress theme folder in your editor of choice. You should see something like this:
