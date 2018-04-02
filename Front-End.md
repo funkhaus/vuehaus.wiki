@@ -179,4 +179,4 @@ would require that `src/templates` contained `MyFirstTemplate.vue` and `AnotherT
 
 **You should also leave the ‘Default’ entry in the array of custom templates.** This gives the admin the chance to switch back to a default template if they need to. [/core-concept]
 
-Let's keep going to the next common WordPress feature, post archives!
+Let's keep going to the next common WordPress feature, [post archives](/funkhaus/vuepress/wiki/Archives)!
