@@ -103,4 +103,4 @@ Head to `wp-admin/options-permalink.php` and set your permalinks to “Custom St
 
 Save this new structure to set up our permalinks to use the name of the post or page, which is necessary to use the Vue router.
 
-That’s it for the back-end! Let’s continue to the [front-end](/Front-End).
+That’s it for the back-end! Let’s continue to the [front-end](/funkhaus/vuepress/wiki/Front-End).
