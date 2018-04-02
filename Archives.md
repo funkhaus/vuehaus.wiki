@@ -299,4 +299,4 @@ Again, it’s very important to let WordPress tell Vue the correct routing schem
 
 **TODO**
 
-Advanced Vuepress Tips & Tricks
+[Advanced Vuepress Tips & Tricks](/funkhaus/vuepress/wiki/Advanced)
